@@ -5,3 +5,9 @@
    - User, groups and roles.
    - Policies in JSON format defines the permission for User, groups and roles.
    ![image](https://user-images.githubusercontent.com/33754197/103194785-aca41d00-4906-11eb-81fe-397865fb6f51.png)
+- ### Amazon Elastic Compute Cloud(EC2)
+   - Capabilites:
+      - Renting virtual machines(EC2)
+      - Storing data on virtual drives(EBS)
+      - Distributing load across machines(ELB)
+      - Scaling service using Auto scaling group(ASG)
