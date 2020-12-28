@@ -29,6 +29,7 @@
      - Whenever we restart the EC2 machine, the public IP will change.
      - We can asssign an elastic IP which remains constant even if we start/stop EC2 instance.
   #### Run Apache Server in Amazon EC2
+     - sudo su (Run as root user for installing service)
      - yum update -y (Keep all linux packages updated)
      - yum install httpd.x86_64 (Install httpd Apache HTTP server)
      - systemctl start httpd.service ( Start http server)
