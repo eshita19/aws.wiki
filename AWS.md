@@ -38,4 +38,10 @@
      - Section to input startup script while launching an EC2 instance.
      - It will be run only once which instance is launched.
      - We can add apache server installation as part of startup script.
+  #### EC2 instance types
+      - On demand - Book an instance whenever you need.
+      - Reserved instance - Reserve an instance for a period of time (Reserved, Convertible reserved(change the instance config), Scheduled(eg: once a week)
+      - Spot instance - On the spot book an instance but it might go out of hand if the price paid is less than current spot price.
+      - Dedicated host instance - Complete physical server booked for a period of time.
+  
  
