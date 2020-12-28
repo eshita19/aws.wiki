@@ -16,3 +16,10 @@
     - Create new instance.
     - Download .pem file.
     - ssh to box : ssh -i ec2-1.pem ec2-user@<IP>
+- ### EC2 Security Groups
+    - Security groups act as firewall on "EC2" instance.
+    - They regulate:
+       - Access to ports.
+       - Authorized IP ranges - IPv4 and IPv6
+       - Control of inbound network (from others to the instance)
+       - Control of outbound network (from instance to others)
