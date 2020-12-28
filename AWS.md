@@ -15,15 +15,16 @@
     - Create new instance.
     - Download .pem file.
     - ssh to box : ssh -i ec2-1.pem ec2-user@<IP>
-#### EC2 Security Groups
+  #### EC2 Security Groups
     - Security groups act as firewall on "EC2" instance.
     - They regulate:
        - Access to ports.
        - Authorized IP ranges - IPv4 and IPv6
        - Control of inbound network (from others to the instance)
        - Control of outbound network (from instance to others)
- #### EC2 IP internal and external
+  #### EC2 IP internal and external
       - EC2 machine comes with
-         - Private IP for the internal AWS network
-         - Public IP for www or ssh to AWS instance.
+      - Private IP for the internal AWS network
+      - Public IP for www or ssh to AWS instance.
       - Whenever we restart the EC2 machine, the public IP will change.
+      - We can asssign an elastic IP which remains constant even if we start/stop EC2 instance.
