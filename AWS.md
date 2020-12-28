@@ -11,3 +11,8 @@
       - Storing data on virtual drives(EBS)
       - Distributing load across machines(ELB)
       - Scaling service using Auto scaling group(ASG)
+
+- ### Create new instance and login to instance
+    - Create new instance.
+    - Download .pem file.
+    - ssh to box : ssh -i ec2-1.pem ec2-user@<IP>
