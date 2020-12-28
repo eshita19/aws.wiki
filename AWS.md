@@ -23,8 +23,14 @@
        - Control of inbound network (from others to the instance)
        - Control of outbound network (from instance to others)
   #### EC2 IP internal and external
-      - EC2 machine comes with
-      - Private IP for the internal AWS network
-      - Public IP for www or ssh to AWS instance.
-      - Whenever we restart the EC2 machine, the public IP will change.
-      - We can asssign an elastic IP which remains constant even if we start/stop EC2 instance.
+     - EC2 machine comes with
+     - Private IP for the internal AWS network
+     - Public IP for www or ssh to AWS instance.
+     - Whenever we restart the EC2 machine, the public IP will change.
+     - We can asssign an elastic IP which remains constant even if we start/stop EC2 instance.
+  #### Run Apache Server in Amazon EC2
+     - yum update -y (Keep all linux packages updated)
+     - yum install httpd.x86_64 (Install httpd Apache HTTP server)
+     - systemctl start httpd.service ( Start http server)
+     - systemctl enable httpd.service ( Add http to systemd)
+ 
