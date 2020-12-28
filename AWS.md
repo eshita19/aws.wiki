@@ -34,4 +34,8 @@
      - yum install httpd.x86_64 (Install httpd Apache HTTP server)
      - systemctl start httpd.service ( Start http server)
      - systemctl enable httpd.service ( Add http to systemd)
+  #### EC2 user data
+     - Section to input startup script while launching an EC2 instance.
+     - It will be run only once which instance is launched.
+     - We can add apache server installation as part of startup script.
  
