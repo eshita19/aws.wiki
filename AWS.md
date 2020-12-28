@@ -39,9 +39,11 @@
      - It will be run only once which instance is launched.
      - We can add apache server installation as part of startup script.
   #### EC2 instance types
-      - On demand - Book an instance whenever you need.
-      - Reserved instance - Reserve an instance for a period of time (Reserved, Convertible reserved(change the instance config), Scheduled(eg: once a week)
-      - Spot instance - On the spot book an instance but it might go out of hand if the price paid is less than current spot price.
-      - Dedicated host instance - Complete physical server booked for a period of time.
+     - On demand - Book an instance whenever you need.
+     - Reserved instance - Reserve an instance for a period of time (Reserved, Convertible reserved(change the instance config), Scheduled(eg: once a week)
+     - Spot instance - On the spot book an instance but it might go out of hand if the price paid is less than current spot price.
+     - Dedicated host instance - Complete physical server booked for a period of time.
+  #### EC2 Elastic Network Interface(ENI):
+     - Network card which can be attached to an instance, so that it has another private IPV4 address.
   
  
