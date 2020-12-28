@@ -45,5 +45,8 @@
      - Dedicated host instance - Complete physical server booked for a period of time.
   #### EC2 Elastic Network Interface(ENI):
      - Network card which can be attached to an instance, so that it has another private IPV4 address.
+  #### Amazon Machine Image 
+     - Using AMIs we create EC2 instances.
+     - Instead of creating EC2 user data for further customisation, we can create a custom AMI for our use.
   
  
