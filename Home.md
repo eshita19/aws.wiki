@@ -1,1 +1,63 @@
-Welcome to the aws wiki!
+# AWS Fundamentals
+- AWS regions : Contains collection of data centers. Eg: ap-south-1(Asia pacific Mumbai)
+- Availability zones: Each AWS region has many availability zones. Each AZ is a cluster of data centers.
+- ### IAM (Identity and Access Management)
+   - User, groups and roles.
+   - Policies in JSON format defines the permission for User, groups and roles.
+   ![image](https://user-images.githubusercontent.com/33754197/103194785-aca41d00-4906-11eb-81fe-397865fb6f51.png)
+- ### Amazon Elastic Compute Cloud(EC2)
+   - Capabilites:
+      - Renting virtual machines(EC2)
+      - Storing data on virtual drives(EBS)
+      - Distributing load across machines(ELB)
+      - Scaling service using Auto scaling group(ASG)
+  #### EC2 Create new instance and login to instance
+    - Create new instance.
+    - Download .pem file.
+    - ssh to box : ssh -i ec2-1.pem ec2-user@<IP>
+  #### EC2 Security Groups
+    - Security groups act as firewall on "EC2" instance.
+    - They regulate:
+       - Access to ports.
+       - Authorized IP ranges - IPv4 and IPv6
+       - Control of inbound network (from others to the instance)
+       - Control of outbound network (from instance to others)
+  #### EC2 IP internal and external
+     - EC2 machine comes with
+     - Private IP for the internal AWS network
+     - Public IP for www or ssh to AWS instance.
+     - Whenever we restart the EC2 machine, the public IP will change.
+     - We can asssign an elastic IP which remains constant even if we start/stop EC2 instance.
+  #### Run Apache Server in Amazon EC2
+     - sudo su (Run as root user for installing service)
+     - yum update -y (Keep all linux packages updated)
+     - yum install httpd.x86_64 (Install httpd Apache HTTP server)
+     - systemctl start httpd.service ( Start http server)
+     - systemctl enable httpd.service ( Add http to systemd)
+  #### EC2 user data
+     - Section to input startup script while launching an EC2 instance.
+     - It will be run only once which instance is launched.
+     - We can add apache server installation as part of startup script.
+  #### EC2 instance types
+     - On demand - Book an instance whenever you need.
+     - Reserved instance - Reserve an instance for a period of time (Reserved, Convertible reserved(change the instance config), Scheduled(eg: once a week)
+     - Spot instance - On the spot book an instance but it might go out of hand if the price paid is less than current spot price.
+     - Dedicated host instance - Complete physical server booked for a period of time.
+  #### EC2 Elastic Network Interface(ENI):
+     - Network card which can be attached to an instance, so that it has another private IPV4 address.
+  #### Amazon Machine Image 
+     - Using AMIs we create EC2 instances.
+     - Instead of creating EC2 user data for further customisation, we can create a custom AMI for our use.
+ #### EC2 load balancing
+    - Horizontal scaling needs load balancer.
+    - Each EC2 instance should expose a health check API. Load balancer keeps on polling the health check status of all EC2 instances in cluster.
+    - Three types of Load balancers
+       - Classic load balancer (2009) - TCP, HTTP, HTTPS.
+       - Application Load balancer (2016) - HTTP/2 and Websocket
+         - Load balancing to different machines and also to different applications in same machine. Good for using Docker instance.
+         - Supports routing based on : path in URL, query strings and hostname.
+       - Network Load balancer(NLB) - Forwards TCP and UDP traffic to instance. Handles millions of requests per second.
+
+     
+  
+ 
