@@ -48,5 +48,12 @@
   #### Amazon Machine Image 
      - Using AMIs we create EC2 instances.
      - Instead of creating EC2 user data for further customisation, we can create a custom AMI for our use.
+ #### EC2 load balancing
+     - Horizontal scaling needs load balancer.
+     - Each EC2 instance should expose a health check API. Load balancer keeps on polling the health check status of all EC2 instances in cluster.
+     - Three types of Load balancers
+         - Classic load balancer (2009) - TCP, HTTP, HTTPS.
+         - 
+     
   
  
