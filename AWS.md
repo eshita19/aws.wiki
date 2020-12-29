@@ -49,11 +49,14 @@
      - Using AMIs we create EC2 instances.
      - Instead of creating EC2 user data for further customisation, we can create a custom AMI for our use.
  #### EC2 load balancing
-     - Horizontal scaling needs load balancer.
-     - Each EC2 instance should expose a health check API. Load balancer keeps on polling the health check status of all EC2 instances in cluster.
-     - Three types of Load balancers
-         - Classic load balancer (2009) - TCP, HTTP, HTTPS.
-         - 
+    - Horizontal scaling needs load balancer.
+    - Each EC2 instance should expose a health check API. Load balancer keeps on polling the health check status of all EC2 instances in cluster.
+    - Three types of Load balancers
+        - Classic load balancer (2009) - TCP, HTTP, HTTPS.
+        - Application Load balancer (2016) - HTTP/2 and Websocket
+              - Load balancing to different machines and also to different applications in same machine. Good for using Docker instance.
+              - Supports routing based on : path in URL, query strings and hostname.
+
      
   
  
