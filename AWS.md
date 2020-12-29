@@ -52,15 +52,15 @@
     - Horizontal scaling needs load balancer.
     - Each EC2 instance should expose a health check API. Load balancer keeps on polling the health check status of all EC2 instances in cluster.
     - **Three types of Load balancers**
-       - Classic load balancer (2009) - TCP, HTTP, HTTPS.
-       - Application Load balancer (2016) - HTTP/2 and Websocket
-         - Load balancing to different machines and also to different applications in same machine. Good for using Docker instance.
-         - Supports routing based on : path in URL, query strings and hostname.
+     - Classic load balancer (2009) - TCP, HTTP, HTTPS.
+     - Application Load balancer (2016) - HTTP/2 and Websocket
+     - Load balancing to different machines and also to different applications in same machine. Good for using Docker instance.
+       - Supports routing based on : path in URL, query strings and hostname.
        - Network Load balancer(NLB) - Forwards TCP and UDP traffic to instance. Handles millions of requests per second.
        - Load balancer Stickiness- Same client is always redirected to same instance behind load balancer for a period of time using sticky cookie.
        - Load balancer Certificates - We can upload SSL certificates in ACM (AWS certificate manager).
        - Load balancer uses SNI(Server name indication) to host multiple certificates under a single IP. Server Name Indication (SNI) is an extension to the Transport Layer Security (TLS) computer networking protocol by which a client indicates which hostname it is attempting to connect to at the start of the handshaking process.[1] This allows a server to present multiple certificates on the same IP address and TCP port number and hence allows multiple secure (HTTPS) websites (or any other service over TLS) to be served by the same IP address without requiring all those sites to use the same certificate.
-      - Connection Draining/Deregistration Delay: When a EC2 instance health check fails, load balancer waits for connection drain period(default 300 S). All new requests are directed to the other healthy EC2 instance.
+    - Connection Draining/Deregistration Delay: When a EC2 instance health check fails, load balancer waits for connection drain period(default 300 S). All new requests are directed to the other healthy EC2 instance.
 
    
     
