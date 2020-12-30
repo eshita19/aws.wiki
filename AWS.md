@@ -86,7 +86,16 @@
          1. Lazy loading - User cache hit, Not found in cache, Read from DB, Write into Cache.  (Slow read operation, Less Cache churn)
          2. Write through -  Write data to DB, Also Write to Cache. (Fast read operation, More cache churn)
      - Caching can be used to store session data across multiple EC2 instances or for DB Caching.
-  
+
+ #### Route 53 (Managed Domain name system)
+   - Route 53 provides managed DNS.
+   - Folowing services are provided by Route 53:
+      1. A: hostname to IPV4
+      2. AAAA: hostname to IPV6
+      3. CNAME: hostname to hostname
+      4. Alias: hostname to AWS resource
+     ![image](https://user-images.githubusercontent.com/33754197/103341981-57a30b00-4aae-11eb-8261-bd2360729e78.png)
+
       
      
  
