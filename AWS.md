@@ -62,15 +62,16 @@
        - Load balancer uses SNI(Server name indication) to host multiple certificates under a single IP. Server Name Indication (SNI) is an extension to the Transport Layer Security (TLS) computer networking protocol by which a client indicates which hostname it is attempting to connect to at the start of the handshaking process.[1] This allows a server to present multiple certificates on the same IP address and TCP port number and hence allows multiple secure (HTTPS) websites (or any other service over TLS) to be served by the same IP address without requiring all those sites to use the same certificate.
     - Connection Draining/Deregistration Delay: When a EC2 instance health check fails, load balancer waits for connection drain period(default 300 S). All new requests are directed to the other healthy EC2 instance.
     - Auto Scaling groups : We can create a cluster of instance with an AMI template. We can increase the number of instances belonging to ASG. We can also automate scale in/out using cloudwatch alarms may be based on CPU utilization %.
-  -#### EBS (Elastic block store)
-     - Each EC2 instance has a root volume which will be gone once EC2 instance is terminated.
-     - We can attach external persistent volume to the instance called Elastic block store(EBS)
-     - It is a network drive not physical drive and needs to be in same AZ as the EC2 instance.
-     - There are different types of EBS:  
+  #### EBS (Elastic block store)
+    - Each EC2 instance has a root volume which will be gone once EC2 instance is terminated.
+    - We can attach external persistent volume to the instance called Elastic block store(EBS)
+    - EC2 instance store/ root volume is physical drive attached to EC2 isntance. EBS is a network drive not physical drive and needs to be in same AZ as the EC2 instance.
+    - There are different types of EBS:  
         - gp2: General purpose Volume(Cheap)
         - IO1: Provisioned IOPS(expensive)
         - st1: Throughput optimized HDD
         - sc1: Cold HDD, Infrequently accessed data.
+
    
     
 
