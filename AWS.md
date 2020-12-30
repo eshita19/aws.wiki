@@ -62,20 +62,31 @@
        - Load balancer uses SNI(Server name indication) to host multiple certificates under a single IP. Server Name Indication (SNI) is an extension to the Transport Layer Security (TLS) computer networking protocol by which a client indicates which hostname it is attempting to connect to at the start of the handshaking process.[1] This allows a server to present multiple certificates on the same IP address and TCP port number and hence allows multiple secure (HTTPS) websites (or any other service over TLS) to be served by the same IP address without requiring all those sites to use the same certificate.
     - Connection Draining/Deregistration Delay: When a EC2 instance health check fails, load balancer waits for connection drain period(default 300 S). All new requests are directed to the other healthy EC2 instance.
     - Auto Scaling groups : We can create a cluster of instance with an AMI template. We can increase the number of instances belonging to ASG. We can also automate scale in/out using cloudwatch alarms may be based on CPU utilization %.
+
   #### EBS (Elastic block store)
-    - Each EC2 instance has a root volume which will be gone once EC2 instance is terminated.
-    - We can attach external persistent volume to the instance called Elastic block store(EBS)
-    - EBS is a network drive not physical drive and needs to be in same AZ as the EC2 instance.
-    - There are different types of EBS:  
+   - Each EC2 instance has a root volume which will be gone once EC2 instance is terminated.
+   - We can attach external persistent volume to the instance called Elastic block store(EBS)
+   - EBS is a network drive not physical drive and needs to be in same AZ as the EC2 instance.
+   - There are different types of EBS:  
         - gp2: General purpose Volume(Cheap)
         - IO1: Provisioned IOPS(expensive)
         - st1: Throughput optimized HDD
         - sc1: Cold HDD, Infrequently accessed data.
-    - EC2 instance store is physical drive attached to few types of  EC2 instance, which will be persisted only during reboots but not when EC2 instance stops or terminated. Instance store offers higher throughput than EBS as it is physically attached to EC2 instance. 
-    - Amazon also provides EFS (Elastic file system) which can be shared across multiple instances in different AZs.
+   - EC2 instance store is physical drive attached to few types of  EC2 instance, which will be persisted only during reboots but not when EC2 instance stops or terminated. Instance store offers higher throughput than EBS as it is physically attached to EC2 instance. 
+   - Amazon also provides EFS (Elastic file system) which can be shared across multiple instances in different AZs.
+
   #### RDS (AWS Relational database service)
-     - Amazon provides RDS for managing SQL based DBs - mysql, postgresql, oracle and Aurora(Amazon's DB)
-     - RDS provides provision for Read replica DB, which is a replica of main DB for read only access. Eg: A production DB with a Read replica DB, wherein read replica DB can be used for reporting application.
-     - RDS provides provision for sync replication across multi AZ. A replica of entire DB for backup on same DNS name. If the main DB goes down, the replica DB can be used.
+    - Amazon provides RDS for managing SQL based DBs - mysql, postgresql, oracle and Aurora(Amazon's DB)
+    - RDS provides provision for Read replica DB, which is a replica of main DB for read only access. Eg: A production DB with a Read replica DB, wherein read replica DB can be used for reporting application.
+    - RDS provides provision for sync replication across multi AZ. A replica of entire DB for backup on same DNS name. If the main DB goes down, the replica DB can be used.
+  #### ElasticCache
+     - AWS provides ElasticCache managed service for caching. It supports REDIS and Memcached.
+     - REDIS supports caching being replicated in multiple nodes in different AZ. Memcached caches across multiple nodes called sharding.
+     - Types of caching:
+         1. Lazy loading - User cache hit, Not found in cache, Read from DB, Write into Cache.  (Slow read operation, Less Cache churn)
+         2. Write through -  Write data to DB, Also Write to Cache. (Fast read operation, More cache churn)
+     - Caching can be used to store session data across multiple EC2 instances or for DB Caching.
+  
+      
      
  
