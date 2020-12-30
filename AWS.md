@@ -72,9 +72,10 @@
         - st1: Throughput optimized HDD
         - sc1: Cold HDD, Infrequently accessed data.
     - EC2 instance store is physical drive attached to few types of  EC2 instance, which will be persisted only during reboots but not when EC2 instance stops or terminated. Instance store offers higher throughput than EBS as it is physically attached to EC2 instance. 
-   
-    
-
+    - Amazon also provides EFS (Elastic file system) which can be shared across multiple instances in different AZs.
+  #### RDS (AWS Relational database service)
+     - Amazon provides RDS for managing SQL based DBs - mysql, postgresql, oracle and Aurora(Amazon's DB)
+     - RDS provides provision for Read replica DB, which is a replica of main DB for read only access. Eg: A production DB with a Read replica DB, wherein read replica DB can be used for reporting application.
+     - RDS provides provision for sync replication across multi AZ. A replica of entire DB for backup on same DNS name. If the main DB goes down, the replica DB can be used.
      
-  
  
