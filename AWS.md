@@ -65,13 +65,13 @@
   #### EBS (Elastic block store)
     - Each EC2 instance has a root volume which will be gone once EC2 instance is terminated.
     - We can attach external persistent volume to the instance called Elastic block store(EBS)
-    - EC2 instance store/ root volume is physical drive attached to EC2 isntance. EBS is a network drive not physical drive and needs to be in same AZ as the EC2 instance.
+    - EBS is a network drive not physical drive and needs to be in same AZ as the EC2 instance.
     - There are different types of EBS:  
         - gp2: General purpose Volume(Cheap)
         - IO1: Provisioned IOPS(expensive)
         - st1: Throughput optimized HDD
         - sc1: Cold HDD, Infrequently accessed data.
-
+    - EC2 instance store is physical drive attached to few types of  EC2 instance, which will be persisted only during reboots but not when EC2 instance stops or terminated. Instance store offers higher throughput than EBS as it is physically attached to EC2 instance. 
    
     
 
