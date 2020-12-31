@@ -96,7 +96,7 @@
       4. Alias: hostname to AWS resource
      ![image](https://user-images.githubusercontent.com/33754197/103341981-57a30b00-4aae-11eb-8261-bd2360729e78.png)
 
- #### VPC Fundamentals
+#### VPC Fundamentals
    - Two types of network - Public and Private network.
    - All the EC2 instance are visible to internet if they are in public network. Internet Gateway connects the devices to WWW.
    - In a private subnet, the devices are connected to NAT(Network address translator) which connects to internet gateway.
