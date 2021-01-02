@@ -110,8 +110,10 @@
    - It also supports versioning.
 
 #### AWS CLI
-   - Instead of operating through AWS management console, we can use AWS CLI.
-   -  Configure AWS CLI on MAC using : aws configure 
-         
-     
+  - Instead of operating through AWS management console, we can use AWS CLI.
+  - Configure AWS CLI on MAC using : aws configure 
+
+#### AWS Elastic Container Service (ECS)         
+  - ECS clusters is a cluster of EC2 instance having ECS agent(Docker container).
+  - 
  
