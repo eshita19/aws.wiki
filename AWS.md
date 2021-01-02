@@ -104,6 +104,14 @@
      1. At EC2 instance level, we have security groups which provides firewall rules.
      2. At subnet level, NACL (Network access control list), provides firewall rules at one or more subnet level. 
 
-      
+#### Amazon S3
+   - S3 can be used to store data.
+   - It stores data in buckets based on unique keys.
+   - It also supports versioning.
+
+#### AWS CLI
+   - Instead of operating through AWS management console, we can use AWS CLI.
+   -  Configure AWS CLI on MAC using : aws configure 
+         
      
  
