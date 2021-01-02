@@ -115,5 +115,5 @@
 
 #### AWS Elastic Container Service (ECS)         
   - ECS clusters is a cluster of EC2 instance having ECS agent(Docker container).
-  - 
+  - ECS is a container orchasteration service which manages all containers.
  
